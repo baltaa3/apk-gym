@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    tools:context=".Configuracion1Activity">
+
+    <!-- Imagen de fondo -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/configuracion1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/panelTexto"
+        android:contentDescription="Fondo de entrenamiento" />
+
+    <!-- Panel negro con texto motivacional -->
+    <LinearLayout
+        android:id="@+id/panelTexto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#121212"
+        app:layout_constraintTop_toBottomOf="@id/backgroundImage"
+        app:layout_constraintBottom_toTopOf="@id/panelMorado">
+
+        <TextView
+            android:id="@+id/txtMotivation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="La constancia es la clave del progreso.\n¡No te rindas!"
+            android:textAlignment="center"
+            android:textColor="#E6FF43"
+            android:textSize="20sp"
+            android:lineSpacingExtra="6dp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Panel morado -->
+
+    <!-- Botón NEXT -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/panelMorado"
+        android:layout_width="407dp"
+        android:layout_height="70dp"
+        android:layout_marginBottom="8dp"
+        android:background="#A391FF"
+        android:padding="16dp"
+        app:layout_constraintBottom_toTopOf="@id/btnNext"
+        tools:layout_editor_absoluteX="4dp">
+
+        <TextView
+            android:id="@+id/txtDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="La consistencia es la clave del progreso. Mantén el enfoque y sigue avanzando hacia tus metas cada día."
+            android:textAlignment="center"
+            android:textColor="#2E2E2E"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="180dp"
+        android:layout_height="48dp"
+        android:layout_marginBottom="36dp"
+        android:background="@drawable/rounded_button"
+        android:text="Next"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
